@@ -1,0 +1,3 @@
+dev.wayron.wws.app.spring.autoconfigure.WwsAppAutoConfiguration
+dev.wayron.wws.app.spring.autoconfigure.WwsAppWebMvcAutoConfiguration
+dev.wayron.wws.app.spring.autoconfigure.WwsAppSecurityAutoConfiguration
